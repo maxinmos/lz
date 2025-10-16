@@ -1,0 +1,22 @@
+{
+    "name": "MABA",
+    "symbol": "MABA",
+    "chainDetails": [
+        {
+            "rpcEnvName": "BSC_TESTNET_RPC",
+            "erc20": "0x0000000000000000000000000000000000000000",
+            "governor": "0x56Fc43Aea1C9DAA36aB5696333227a8cae74cE30",
+            "isNativeGasToken": false,
+            "bridgeDetails": [
+            ]
+        },
+        {
+            "rpcEnvName": "BASE_SEPOLIA_RPC",
+            "erc20": "0x0000000000000000000000000000000000000000",
+            "governor": "0x56Fc43Aea1C9DAA36aB5696333227a8cae74cE30",
+            "isNativeGasToken": false,
+            "bridgeDetails": [
+            ]
+        }
+    ]
+}
