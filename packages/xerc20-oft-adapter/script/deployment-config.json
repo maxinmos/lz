@@ -1,0 +1,16 @@
+{
+    "chainDetails": [
+        {
+            "rpcEnvName": "BSC_TESTNET_RPC",
+            "xErc20": "0x4ED27F63f2C5a8aDDf98c5eb764d8ddf711e8517",
+            "lzEndpoint": "0x6EDCE65403992e310A62460808c4b910D972f10f",
+            "delegate": "0x56Fc43Aea1C9DAA36aB5696333227a8cae74cE30"
+        },
+        {
+            "rpcEnvName": "BASE_SEPOLIA_RPC",
+            "xErc20": "0x4ED27F63f2C5a8aDDf98c5eb764d8ddf711e8517",
+            "lzEndpoint": "0x6EDCE65403992e310A62460808c4b910D972f10f",
+            "delegate": "0x56Fc43Aea1C9DAA36aB5696333227a8cae74cE30"
+        }
+    ]
+}

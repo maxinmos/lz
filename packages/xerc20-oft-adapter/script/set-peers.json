@@ -1,0 +1,16 @@
+{
+    "chainDetails": [
+        {
+            "remoteEIDs": [40245],
+            "remoteOFTAddresses": ["0x24276bbeb0ad3cd5ecbbee7c64fac7634484220f"],
+            "oapp": "0x24276bbeb0ad3cd5ecbbee7c64fac7634484220f",
+            "rpcEnvName": "BSC_TESTNET_RPC"
+        },
+        {
+            "remoteEIDs": [40102],
+            "remoteOFTAddresses": ["0x24276bbeb0ad3cd5ecbbee7c64fac7634484220f"],
+            "oapp": "0x24276bbeb0ad3cd5ecbbee7c64fac7634484220f",
+            "rpcEnvName": "BASE_SEPOLIA_RPC"
+        }
+    ]
+}

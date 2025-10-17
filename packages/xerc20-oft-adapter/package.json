@@ -1,0 +1,35 @@
+{
+  "name": "xerc20-oft-adapter",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "forge build",
+    "clean": "rm -rf artifacts cache out",
+    "compile": "forge build",
+    "deploy": "forge script script/Deploy.s.sol --legacy --via-ir",
+    "deploy:broadcast": "forge script script/Deploy.s.sol:DeployXERC20OFTAdapter --legacy --broadcast --verify --via-ir",
+    "config:setlib": "forge script script/SetLibraries.s.sol:SetLibraries --legacy --broadcast --via-ir",
+    "config:setconfig": "forge script script/SetConfig.s.sol:SetConfig --legacy --broadcast --via-ir",
+    "config:setpeers": "forge script script/SetPeers.s.sol:SetPeers --legacy --broadcast --via-ir",
+    "send:oft": "forge script script/SendOFT.s.sol:SendOFT --fork-url 'wss://bsc-testnet-rpc.publicnode.com' --legacy --broadcast --via-ir",
+    "test": "forge test -vvv",
+    "test:gas": "forge test --gas-report",
+    "lint": "forge fmt --check && solhint 'src/**/*.sol'",
+    "lint:fix": "forge fmt && solhint 'src/**/*.sol' --fix"
+  },
+  "devDependencies": {
+    "@layerzerolabs/lz-evm-protocol-v2": "^3.0.75",
+    "@layerzerolabs/lz-evm-messagelib-v2": "^3.0.75",
+    "@layerzerolabs/oapp-evm": "^0.3.2",
+    "@layerzerolabs/oft-evm": "^3.2.0",
+    "@layerzerolabs/toolbox-foundry": "~0.1.12",
+    "@openzeppelin/contracts": "^5.0.2",
+    "dotenv": "^16.4.1",
+    "solhint": "^4.1.1",
+    "solidity-bytes-utils": "^0.8.2"
+  },
+  "engines": {
+    "node": ">=18.16.0"
+  }
+}

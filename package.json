@@ -4,10 +4,15 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "xerc20:deploy-factory": "dotenv -e packages/xERC20/.env -- bash -c 'pnpm --filter ./packages/xERC20 run script:DeployFactory:broadcast --rpc-url \"${RPC_URL:-$1}\"' bash",
-    "xerc20:deploy-factory:base-sepolia": "dotenv -e packages/xERC20/.env -- bash -c 'pnpm xerc20:deploy-factory $BASE_SEPOLIA_RPC'",
-    "xerc20:deploy-factory:bsc-testnet":  "dotenv -e packages/xERC20/.env -- bash -c 'pnpm xerc20:deploy-factory $BSC_TESTNET_RPC'",
-    "xerc20:deploy-token": "dotenv -e packages/xERC20/.env -- bash -c 'pnpm --filter ./packages/xERC20 run script:DeployXERC20:broadcast'"
+    "xerc20:deploy-factory": "dotenv -e packages/xerc20/.env -- bash -c 'pnpm --filter ./packages/xerc20 run script:DeployFactory:broadcast --rpc-url \"${RPC_URL:-$1}\"' bash",
+    "xerc20:deploy-factory:base-sepolia": "dotenv -e packages/xerc20/.env -- bash -c 'pnpm xerc20:deploy-factory $BASE_SEPOLIA_RPC'",
+    "xerc20:deploy-factory:bsc-testnet":  "dotenv -e packages/xerc20/.env -- bash -c 'pnpm xerc20:deploy-factory $BSC_TESTNET_RPC'",
+    "xerc20:deploy-token": "dotenv -e packages/xerc20/.env -- bash -c 'pnpm --filter ./packages/xerc20 run script:DeployXERC20:broadcast'",
+    "xerc20oftadapter:deploy": "dotenv -e packages/xerc20-OFT-Adapter/.env -- bash -c 'pnpm --filter ./packages/xerc20-oft-adapter run deploy:broadcast'",
+    "xerc20oftadapter:configlib": "dotenv -e packages/xerc20-OFT-Adapter/.env -- bash -c 'pnpm --filter ./packages/xerc20-oft-adapter run config:setlib'",
+    "xerc20oftadapter:configset": "dotenv -e packages/xerc20-OFT-Adapter/.env -- bash -c 'pnpm --filter ./packages/xerc20-oft-adapter run config:setconfig'",
+    "xerc20oftadapter:configpeers": "dotenv -e packages/xerc20-OFT-Adapter/.env -- bash -c 'pnpm --filter ./packages/xerc20-oft-adapter run config:setpeers'",
+    "xerc20oftadapter:sendoft": "dotenv -e packages/xerc20-OFT-Adapter/.env -- bash -c 'pnpm --filter ./packages/xerc20-oft-adapter run send:oft'"
   },
   "keywords": [],
   "author": "",
